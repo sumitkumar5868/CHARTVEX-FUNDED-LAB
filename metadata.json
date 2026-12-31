@@ -1,0 +1,6 @@
+{
+  "name": "CHARTVEX FUNDED LAB",
+  "description": "Universal Prop Firm Challenge Simulator powered by a deterministic multi-stage Monte Carlo engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
