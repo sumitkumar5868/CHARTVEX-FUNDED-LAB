@@ -1,107 +1,132 @@
-<div align="center">
+\<div align="center">
 
 # ⚡ CHARTVEX FUNDED LAB
 
 ### ONE PLATFORM. EVERY PROP FIRM. SMARTER TRADING.
 
-**Your Ultimate Prop Firm Challenge Simulator & Risk Management Workstation.**
+**The Free Prop Firm Challenge Simulator & Advanced Risk Management Platform.**
 
-A modern, free platform designed to help traders understand prop firm rules, calculate trading risks, simulate funded challenges, and monitor their performance — all from one place.
+Calculate. Simulate. Analyze. Manage Risk.
 
-<br/>
+A unified trading workstation designed to simplify prop firm challenges, trading calculations, drawdown management and performance tracking.
 
-[![Project](https://img.shields.io/badge/Project-CHARTVEX%20FUNDED%20LAB-black?style=for-the-badge)](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)
-[![Status](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Free](https://img.shields.io/badge/Pricing-Free-00C853?style=for-the-badge)](#-our-mission)
+\<br/>
 
-<br/>
+\<a href="[https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/](https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/)">
+\<img src="[https://img.shields.io/badge/🚀\_LAUNCH_LIVE_APPLICATION-00C853?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/🚀_LAUNCH_LIVE_APPLICATION-00C853?style=for-the-badge\&logo=googlecloud\&logoColor=white)" alt="Live Application"/>
+\</a>
+
+\<a href="[https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)">
+\<img src="[https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Repository"/>
+\</a>
+
+\<br/>\<br/>
+
+
+
+
+\
+
 
 **Built for traders. Designed for discipline.**
 
-[Explore Repository](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB) · [Report Bug](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB/issues) · [Request Feature](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB/issues)
+\</div>
 
-</div>
+---
+
+## 🌐 Live Application
+
+Experience CHARTVEX FUNDED LAB directly in your browser.
+
+**Live Website:**
+[https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/](https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/)
+
+**GitHub Repository:**
+[https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)
+
+No installation is required to access the deployed application.
 
 ---
 
 ## 📌 Table of Contents
 
-- [About the Project](#-about-the-project)
-- [The Problem](#-the-problem)
-- [Our Solution](#-our-solution)
-- [Core Features](#-core-features)
-- [Supported Prop Firms](#-supported-prop-firms)
-- [Challenge Simulator](#-challenge-simulator)
-- [Risk Management System](#-risk-management-system)
-- [Technology Stack](#-technology-stack)
-- [System Architecture](#-system-architecture)
-- [Getting Started](#-getting-started)
-- [Environment Configuration](#-environment-configuration)
-- [Project Structure](#-project-structure)
-- [Development Roadmap](#-development-roadmap)
-- [Contributing](#-contributing)
-- [Disclaimer](#-financial-disclaimer)
-- [Our Mission](#-our-mission)
+1. [About the Project](#-about-the-project)
+2. [The Problem](#-the-problem)
+3. [Our Solution](#-our-solution)
+4. [Core Features](#-core-features)
+5. [Multi-Prop Firm Ecosystem](#-multi-prop-firm-ecosystem)
+6. [Challenge Simulator](#-challenge-simulator)
+7. [Risk Management](#-risk-management-system)
+8. [Trading Analytics](#-trading-performance-analytics)
+9. [Technology Stack](#-technology-stack)
+10. [System Architecture](#-system-architecture)
+11. [Installation](#-getting-started)
+12. [Environment Configuration](#-environment-configuration)
+13. [Project Structure](#-project-structure)
+14. [Development Roadmap](#-development-roadmap)
+15. [Contributing](#-contributing)
+16. [Disclaimer](#-financial-disclaimer)
+17. [Developer](#-developer)
 
 ---
 
 # 🚀 About the Project
 
-**CHARTVEX FUNDED LAB** is a prop firm challenge simulation and trading risk management platform built to simplify the complicated world of proprietary trading challenges.
+**CHARTVEX FUNDED LAB** is a free Prop Firm Challenge Simulator and Trading Risk Management Platform designed to help traders navigate the complexities of proprietary trading evaluations.
 
-Traders frequently struggle to understand different prop firm rules, calculate daily drawdown, track maximum loss limits, determine appropriate position sizes, and monitor their challenge progress.
+Managing a funded trading challenge requires more than identifying profitable trades. Traders must understand account rules, profit targets, daily drawdown, maximum loss limits, position sizing and risk exposure.
 
-CHARTVEX FUNDED LAB aims to bring these essential tools together in one centralized workstation.
+Different proprietary trading firms have different evaluation structures and trading restrictions. Managing these requirements manually can become complicated.
 
-Instead of manually calculating everything through spreadsheets, traders can use a unified interface to configure account parameters, evaluate trading scenarios, and understand their risk exposure.
+CHARTVEX FUNDED LAB aims to bring these essential calculations and management tools together in one centralized platform.
 
 ### Our Vision
 
-Build a comprehensive platform where traders can:
+To build an accessible ecosystem where traders can:
 
-- Compare different prop firm challenge rules.
-- Calculate risk before entering a trade.
-- Simulate evaluation challenges.
-- Monitor account performance.
-- Understand drawdown limitations.
-- Improve trading discipline.
+- Explore and compare prop firm rules.
+- Calculate trading risks before entering positions.
+- Simulate funded account challenges.
+- Monitor daily and maximum drawdown.
+- Track challenge progress.
+- Analyze trading performance.
+- Make more informed risk-management decisions.
 
-**One dashboard. Multiple prop firms. Better risk awareness.**
+**One Dashboard. Multiple Prop Firms. Smarter Trading.**
 
 ---
 
 # 🎯 The Problem
 
-Prop firm trading introduces additional challenges beyond normal trading.
+Prop firm challenges introduce several difficulties for traders.
 
-| Problem | Impact |
-|---|---|
-| Different firm rules | Confusion between challenge requirements |
-| Daily drawdown | Unexpected account violations |
-| Maximum drawdown | Difficulty monitoring total risk |
-| Position sizing | Incorrect lot size calculations |
-| Profit targets | Poor challenge planning |
-| Multiple accounts | Complicated performance tracking |
-| Rule interpretation | Accidental violations |
+| Challenge                 | Common Problem                    |
+| ------------------------- | --------------------------------- |
+| Different prop firm rules | Confusing evaluation requirements |
+| Daily drawdown            | Unexpected account violations     |
+| Maximum drawdown          | Difficulty managing total risk    |
+| Position sizing           | Incorrect lot size calculations   |
+| Profit targets            | Poor challenge planning           |
+| Multiple accounts         | Complicated account management    |
+| Trading performance       | Inconsistent performance tracking |
 
-Most traders use multiple websites, spreadsheets, and calculators to manage these requirements.
+Traders often depend on multiple websites, spreadsheets and independent calculators.
 
-CHARTVEX FUNDED LAB aims to simplify this workflow.
+CHARTVEX FUNDED LAB aims to simplify this entire workflow.
 
 ---
 
 # 💡 Our Solution
 
-A centralized prop firm management workstation with configurable challenge parameters and trading calculations.
+A unified platform designed around five major components:
 
-The platform is designed around five major areas:
-
-1. **Challenge Management** – Configure and simulate prop firm evaluations.
-2. **Risk Management** – Calculate position sizing and risk exposure.
-3. **Drawdown Monitoring** – Understand daily and overall loss limits.
-4. **Performance Analytics** – Evaluate trading results and account progress.
-5. **Multi-Firm Configuration** – Work with different prop firm rule structures.
+| Component             | Purpose                                     |
+| --------------------- | ------------------------------------------- |
+| Challenge Simulator   | Simulate prop firm evaluation challenges    |
+| Risk Management       | Calculate position sizing and risk exposure |
+| Drawdown Calculator   | Monitor account loss limitations            |
+| Prop Firm Profiles    | Configure different firm rules              |
+| Performance Analytics | Understand trading performance              |
 
 ---
 
@@ -109,55 +134,53 @@ The platform is designed around five major areas:
 
 ## 1. Multi-Prop Firm Support
 
-A unified configuration system designed to accommodate different proprietary trading firms.
+A configurable ecosystem designed to accommodate different proprietary trading firms.
 
-Each firm may have different:
+Supported configuration parameters include:
 
-- Evaluation models.
 - Account sizes.
 - Profit targets.
-- Daily drawdown limits.
-- Maximum drawdown limits.
+- Daily drawdown.
+- Maximum drawdown.
 - Minimum trading days.
+- Evaluation phases.
 - Trading restrictions.
-- Payout conditions.
+- Payout requirements.
 
-The platform aims to provide configurable rule profiles rather than assuming every prop firm follows identical rules.
+The platform aims to support different challenge models without assuming that every firm follows identical rules.
 
 ## 2. Funded Challenge Simulator
 
-Simulate evaluation challenges using configurable account parameters.
+Simulate funded account evaluations using configurable account parameters.
 
-**Example configuration:**
+**Example Configuration:**
 
-| Parameter | Example |
-|---|---:|
-| Account Balance | $10,000 |
-| Profit Target | 10% |
-| Daily Drawdown | 5% |
-| Maximum Drawdown | 10% |
-| Risk Per Trade | 1% |
-| Challenge Type | Two-Step |
+| Parameter        |  Example |
+| ---------------- | -------: |
+| Account Balance  |  $10,000 |
+| Profit Target    |      10% |
+| Daily Drawdown   |       5% |
+| Maximum Drawdown |      10% |
+| Risk Per Trade   |       1% |
+| Challenge Model  | Two-Step |
 
-The simulator can be used to understand how different trading outcomes affect challenge progress.
+Understand how hypothetical trading outcomes affect account performance and challenge progress.
 
 ## 3. Advanced Risk Calculator
 
-Calculate essential trading parameters before executing a trade.
-
-Designed calculations include:
+Calculate important trading parameters:
 
 - Risk amount.
-- Stop-loss distance.
 - Position size.
 - Lot size.
+- Stop-loss distance.
 - Potential profit.
 - Potential loss.
 - Risk-to-reward ratio.
 
 ## 4. Drawdown Management
 
-Understand account loss limitations using configurable drawdown rules.
+Understand account loss limitations through configurable calculations.
 
 Designed monitoring categories:
 
@@ -165,16 +188,15 @@ Designed monitoring categories:
 - Maximum drawdown.
 - Equity-based drawdown.
 - Balance-based drawdown.
+- Static drawdown.
 - Trailing drawdown.
-- Remaining daily loss allowance.
-
-Different prop firms calculate drawdown differently. The selected rule profile must determine the applicable calculation.
+- Remaining loss allowance.
 
 ## 5. Trading Performance Analytics
 
-A performance analysis workspace designed to help traders understand their trading statistics.
+Analyze trading performance through important statistical metrics.
 
-Potential metrics include:
+Potential analytics include:
 
 - Total trades.
 - Winning trades.
@@ -186,115 +208,118 @@ Potential metrics include:
 - Maximum drawdown.
 - Equity curve.
 
-## 6. Interactive Analytics
+## 6. Interactive Data Visualization
 
-Visualize trading performance through interactive charts.
+Visualize trading statistics using interactive charts.
 
-The project includes Recharts for data visualization.
+Planned visualizations:
 
-Planned analytical visualizations include:
-
-- Equity curves.
+- Equity progression.
 - Profit and loss distribution.
 - Trading performance trends.
 - Challenge progress.
 - Risk exposure.
 
-## 7. Modern User Experience
+## 7. Modern User Interface
 
-Designed with a modern frontend architecture.
+Designed with a modern, responsive frontend experience.
 
 Interface priorities:
 
 - Clean dashboard.
-- Responsive layouts.
 - Interactive components.
-- Smooth transitions.
+- Responsive layouts.
+- Smooth animations.
 - Clear financial metrics.
 - Easy navigation.
 - Minimal visual clutter.
 
 ---
 
-# 🏢 Supported Prop Firms
+# 🏢 Multi-Prop Firm Ecosystem
 
-CHARTVEX FUNDED LAB is designed to support multiple proprietary trading firms through configurable rule profiles.
+CHARTVEX FUNDED LAB aims to accommodate different proprietary trading firms through configurable rule profiles.
 
-Examples of firms that can be added to the platform:
+Potential firms include:
 
-| Prop Firm | Configuration Support |
-|---|---|
-| FTMO | Planned |
-| FundedNext | Planned |
-| The5ers | Planned |
-| E8 Markets | Planned |
-| Funding Pips | Planned |
-| Alpha Capital Group | Planned |
-| Funded Trading Plus | Planned |
-| Topstep | Planned |
-| MyFundedFX | Planned |
-| Other Firms | Custom Profiles |
+| Prop Firm            | Integration Status |
+| -------------------- | ------------------ |
+| FTMO                 | Planned            |
+| FundedNext           | Planned            |
+| The5ers              | Planned            |
+| E8 Markets           | Planned            |
+| Funding Pips         | Planned            |
+| Alpha Capital Group  | Planned            |
+| Funding Traders Plus | Planned            |
+| Topstep              | Planned            |
+| MyFundedFX           | Planned            |
+| Custom Prop Firms    | Planned            |
 
-**Important:** The table identifies potential integrations, not verified official integrations. Firm rules should be independently verified and updated before being used for calculations.
+*These are potential supported firms, not verified live integrations. Firm-specific rules must be implemented and validated before being advertised as supported.*
 
-The long-term goal is to support a flexible custom rule engine so users can configure virtually any challenge model.
+### Custom Prop Firm Configuration
+
+The long-term goal is to allow traders to configure their own challenge parameters.
+
+This includes:
+
+- Custom account balance.
+- Custom profit target.
+- Custom daily loss limit.
+- Custom maximum drawdown.
+- Custom evaluation phases.
+- Custom trading restrictions.
 
 ---
 
 # 🧮 Challenge Simulator
 
-The challenge simulator is intended to help traders understand how their account behaves under different trading scenarios.
+The challenge simulator is designed to help traders understand how different trading outcomes affect their funded account evaluation.
 
-### Example: $10,000 Evaluation
+### Example: $10,000 Challenge
 
-| Metric | Value |
-|---|---:|
+| Metric           |   Value |
+| ---------------- | ------: |
 | Starting Balance | $10,000 |
-| Profit Target | 10% |
-| Target Amount | $1,000 |
-| Daily Drawdown | 5% |
-| Daily Limit | $500 |
-| Maximum Drawdown | 10% |
-| Maximum Loss | $1,000 |
+| Profit Target    |     10% |
+| Target Amount    |  $1,000 |
+| Daily Drawdown   |      5% |
+| Daily Limit      |    $500 |
+| Maximum Drawdown |     10% |
+| Maximum Loss     |  $1,000 |
 
-### Example Progress
+### Hypothetical Account Progress
 
-| Trading Result | Account Balance |
-|---|---:|
-| Starting Balance | $10,000 |
-| Day 1 | $10,250 |
-| Day 2 | $10,400 |
-| Day 3 | $10,650 |
-| Day 4 | $10,850 |
-| Day 5 | $11,000 |
+| Trading Day      | Account Balance |
+| ---------------- | --------------: |
+| Starting Balance |         $10,000 |
+| Day 1            |         $10,250 |
+| Day 2            |         $10,400 |
+| Day 3            |         $10,650 |
+| Day 4            |         $10,850 |
+| Day 5            |         $11,000 |
 
-This example illustrates a hypothetical account reaching its profit target. It does not represent a guaranteed trading outcome.
+This illustrates a hypothetical account reaching its profit target, not a guaranteed outcome.
 
 ---
 
 # 🛡️ Risk Management System
 
-Risk management is one of the most important components of funded trading.
+Risk management is fundamental to successful prop firm trading.
 
-CHARTVEX FUNDED LAB aims to make risk calculations easier and more transparent.
+CHARTVEX FUNDED LAB aims to make trading calculations more transparent and accessible.
 
-### Position Size Calculation
+### Risk Amount
 
-For a simple fixed-risk model:
+`Risk Amount = Account Balance × Risk Percentage / 100`
 
-**Risk Amount**
+### Position Size
 
-`Account Balance × Risk Percentage / 100`
-
-**Position Size**
-
-`Risk Amount / Monetary Stop-Loss Value Per Lot`
-
-Actual lot-size calculations depend on the instrument, contract specification, tick value, account currency, and broker.
+`Position Size = Risk Amount / Monetary Stop-Loss Value Per Lot`
 
 ### Risk-to-Reward Ratio
 
-`Risk-to-Reward = Potential Reward / Potential Risk`
+`RR = Potential Reward / Potential Risk`
 
 Example:
 
@@ -302,34 +327,52 @@ Example:
 - Potential Reward: $300
 - Risk-to-Reward: 1:3
 
-### Drawdown Calculation
+### Drawdown Percentage
 
 `Drawdown % = (Reference Balance - Current Equity) / Reference Balance × 100`
 
-This is a simplified formula. Daily, static, and trailing drawdown models require different reference-balance rules.
+**Note:** Actual drawdown calculations depend on the selected prop firm's rules, including static, trailing, equity-based and balance-based models.
+
+---
+
+# 📊 Trading Performance Analytics
+
+Trading performance should be evaluated using measurable statistics rather than emotions.
+
+The platform aims to provide an analytical environment for understanding trading behaviour.
+
+| Metric           | Purpose                            |
+| ---------------- | ---------------------------------- |
+| Win Rate         | Percentage of profitable trades    |
+| Profit Factor    | Gross profit divided by gross loss |
+| Average RR       | Average reward relative to risk    |
+| Net P&L          | Overall trading result             |
+| Maximum Drawdown | Largest observed account decline   |
+| Equity Curve     | Account performance over time      |
 
 ---
 
 # 🧰 Technology Stack
 
-The project uses a modern web development stack.
+CHARTVEX FUNDED LAB uses a modern web development ecosystem.
 
-| Technology | Purpose |
-|---|---|
-| React 19 | Frontend application |
-| TypeScript | Type safety |
-| Vite | Development server and build tooling |
-| Tailwind CSS 4 | Styling |
-| Framer Motion | UI animations |
-| Recharts | Data visualization |
-| Lucide React | Icon library |
-| Google Gemini API | AI integration |
-| jsPDF | PDF generation |
-| Express | Server-side functionality |
+| Technology        | Purpose                       |
+| ----------------- | ----------------------------- |
+| React 19          | Frontend application          |
+| TypeScript        | Type safety                   |
+| Vite              | Development and build tooling |
+| Tailwind CSS 4    | Styling                       |
+| Framer Motion     | Animations                    |
+| Recharts          | Data visualization            |
+| Lucide React      | Icon library                  |
+| Google Gemini API | AI integration                |
+| jsPDF             | PDF generation                |
+| Express           | Server-side functionality     |
 
 ### Development Tools
 
-- Bun / npm
+- Node.js
+- npm / Bun
 - Git
 - GitHub
 - Visual Studio Code
@@ -338,7 +381,7 @@ The project uses a modern web development stack.
 
 # 🏗️ System Architecture
 
-The application follows a component-based frontend architecture.
+The application follows a modular, component-based architecture.
 
 ```mermaid
 flowchart TD
@@ -368,8 +411,8 @@ flowchart TD
 - Reusable calculation utilities.
 - Type-safe data handling.
 - Configurable prop firm rules.
-- Separation of UI and calculation logic.
-- Extensible architecture.
+- Separation of interface and business logic.
+- Extensible application architecture.
 
 ---
 
@@ -377,28 +420,28 @@ flowchart TD
 
 Follow these instructions to run the project locally.
 
-## Prerequisites
+### Prerequisites
 
-Install the following:
+Install:
 
 - Node.js
 - npm or Bun
 - Git
-- Code editor (VS Code recommended)
+- Visual Studio Code (recommended)
 
-## 1. Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB.git
 ```
 
-## 2. Navigate to the Project
+### 2. Navigate to Project
 
 ```bash
 cd CHARTVEX-FUNDED-LAB
 ```
 
-## 3. Install Dependencies
+### 3. Install Dependencies
 
 Using npm:
 
@@ -412,82 +455,68 @@ Or using Bun:
 bun install
 ```
 
-## 4. Configure Environment Variables
+### 4. Configure Environment Variables
 
 Create a `.env.local` file in the root directory.
-
-Add your configuration:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 APP_URL=http://localhost:3000
 ```
 
-Keep API keys private. Never commit real credentials to GitHub.
+Keep private API credentials secure.
 
-## 5. Start Development Server
-
-Using npm:
+### 5. Start Development Server
 
 ```bash
 npm run dev
 ```
 
-Using Bun:
+Or:
 
 ```bash
 bun run dev
 ```
 
-Open:
+Open the local URL displayed in your terminal.
 
-```text
-http://localhost:3000
-```
-
-## 6. Build for Production
+### 6. Production Build
 
 ```bash
 npm run build
 ```
 
-## 7. Preview Production Build
+### 7. Preview Production Build
 
 ```bash
 npm run preview
 ```
 
-## 8. TypeScript Validation
-
-```bash
-npm run lint
-```
+*Use the actual scripts and port configured in package.json and Vite configuration.*
 
 ---
 
 # 🔐 Environment Configuration
 
-| Variable | Description |
-|---|---|
-| GEMINI_API_KEY | API key for Gemini integration |
-| APP_URL | Application hosting URL |
+| Variable       | Description           |
+| -------------- | --------------------- |
+| GEMINI_API_KEY | Gemini API credential |
+| APP_URL        | Application URL       |
 
-**Security recommendations:**
+### Security Recommendations
 
 - Never expose private API keys in frontend code.
 - Never commit `.env.local`.
-- Use server-side API calls for secret credentials.
-- Validate user inputs.
-- Avoid storing sensitive account credentials.
-- Use HTTPS in production.
+- Use server-side API requests for secret credentials.
+- Validate incoming user inputs.
+- Avoid collecting sensitive trading account credentials.
+- Use HTTPS for production deployments.
 
 ---
 
 # 📁 Project Structure
 
-The repository currently uses a `src` directory and a Vite-based application structure.
-
-A recommended organization for future development:
+Recommended architecture for future development:
 
 ```text
 CHARTVEX-FUNDED-LAB/
@@ -508,51 +537,46 @@ CHARTVEX-FUNDED-LAB/
 │   │   └── analytics/
 │   │
 │   ├── services/
-│   │
 │   ├── utils/
-│   │
 │   ├── hooks/
-│   │
 │   ├── types/
 │   │
 │   └── App.tsx
 │
 ├── public/
-│
 ├── .env.example
 ├── .gitignore
 ├── index.html
 ├── package.json
 ├── tsconfig.json
 ├── vite.config.ts
-│
 └── README.md
 ```
 
-*This is a recommended organization, not a claim that every listed directory currently exists.*
+*Illustrative recommended structure; actual repository directories may differ.*
 
 ---
 
 # 🗺️ Development Roadmap
 
-Our goal is to evolve CHARTVEX FUNDED LAB into a comprehensive prop firm management platform.
+Our goal is to evolve CHARTVEX FUNDED LAB into a comprehensive prop firm management ecosystem.
 
 ### Phase 1 — Core Platform
 
-- [x] Initialize React and TypeScript project.
+- [x] Initialize React and TypeScript.
 - [x] Configure Vite.
 - [x] Configure Tailwind CSS.
-- [x] Integrate charting dependencies.
-- [ ] Complete core dashboard.
-- [ ] Validate calculation engine.
+- [x] Integrate visualization dependencies.
+- [ ] Validate core calculation engine.
+- [ ] Complete dashboard functionality.
 
 ### Phase 2 — Prop Firm Ecosystem
 
-- [ ] Multi-prop firm profiles.
+- [ ] Multiple prop firm profiles.
 - [ ] Custom prop firm configuration.
 - [ ] Challenge rule management.
-- [ ] Two-step challenge support.
 - [ ] One-step challenge support.
+- [ ] Two-step challenge support.
 - [ ] Instant funding configuration.
 
 ### Phase 3 — Advanced Risk Management
@@ -575,10 +599,10 @@ Our goal is to evolve CHARTVEX FUNDED LAB into a comprehensive prop firm managem
 
 ### Phase 5 — Advanced Ecosystem
 
-- [ ] AI-assisted trading performance insights.
+- [ ] AI-assisted trading insights.
 - [ ] Multiple account management.
 - [ ] Challenge history.
-- [ ] Advanced comparison tools.
+- [ ] Advanced prop firm comparison.
 - [ ] Mobile optimization.
 - [ ] Cloud synchronization.
 
@@ -588,7 +612,7 @@ Our goal is to evolve CHARTVEX FUNDED LAB into a comprehensive prop firm managem
 
 Contributions are welcome!
 
-Whether you are a developer, trader, designer, or trading enthusiast, your contributions can help improve the project.
+Whether you are a developer, trader, designer or trading enthusiast, your contribution can help improve CHARTVEX FUNDED LAB.
 
 ### How to Contribute
 
@@ -597,8 +621,6 @@ Whether you are a developer, trader, designer, or trading enthusiast, your contr
 3. Implement your changes.
 4. Test your implementation.
 5. Submit a Pull Request.
-
-Example:
 
 ```bash
 git checkout -b feature/new-calculator
@@ -610,52 +632,42 @@ git commit -m "Add new trading calculator"
 git push origin feature/new-calculator
 ```
 
-Then open a Pull Request on GitHub.
+Then open a Pull Request.
 
 ### Contribution Guidelines
 
-- Keep code clean and maintainable.
+- Write clean and maintainable code.
 - Follow existing project conventions.
-- Test calculation accuracy.
-- Avoid exposing sensitive credentials.
-- Provide clear descriptions for changes.
+- Test financial calculations.
+- Protect sensitive credentials.
+- Document important changes.
 
 ---
 
-# 📢 Bug Reports & Feature Requests
+# 🐛 Bug Reports & Feature Requests
 
-Found a bug or have an idea?
+Found a bug or have an improvement idea?
 
-We encourage users to report issues and suggest improvements.
+We welcome feedback from the trading and developer community.
 
-[Open a GitHub Issue](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB/issues)
+**Report Issues / Request Features:**
 
----
-
-# 🎯 Our Mission
-
-We believe traders should have access to powerful trading management tools without expensive subscriptions.
-
-CHARTVEX FUNDED LAB is being developed with one simple mission:
-
-**Make prop firm calculations, challenge simulation, and risk management accessible to everyone.**
-
-Our long-term vision is to create a free, reliable, and comprehensive ecosystem for the global prop trading community.
+[https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB/issues](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB/issues)
 
 ---
 
 # ⚠️ Financial Disclaimer
 
-CHARTVEX FUNDED LAB is an educational and informational software project.
+CHARTVEX FUNDED LAB is an independent educational and informational software project.
 
 - It does not provide financial or investment advice.
 - It does not guarantee trading profits.
 - It does not guarantee passing any prop firm challenge.
 - Calculations depend on the accuracy of user-provided information.
 - Prop firm rules may change without notice.
-- Users must independently verify official firm rules before relying on any calculation.
+- Users should independently verify official firm rules before relying on calculations.
 
-CHARTVEX FUNDED LAB is an independent project and is not officially affiliated with, endorsed by, or sponsored by any proprietary trading firm mentioned in this repository.
+CHARTVEX FUNDED LAB is not officially affiliated with, endorsed by, or sponsored by any proprietary trading firm mentioned in this repository.
 
 Trading involves substantial financial risk.
 
@@ -663,7 +675,7 @@ Trading involves substantial financial risk.
 
 # 👨‍💻 Developer
 
-<div align="center">
+\<div align="center">
 
 ### SUMIT KUMAR
 
@@ -671,24 +683,36 @@ Trading involves substantial financial risk.
 
 Building technology-driven tools for traders and the trading community.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sumit%20Kumar-black?style=for-the-badge&logo=github)](https://github.com/sumitkumar5868)
+\<a href="[https://github.com/sumitkumar5868](https://github.com/sumitkumar5868)">
+\<img src="[https://img.shields.io/badge/GitHub-Sumit%20Kumar-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sumit%20Kumar-black?style=for-the-badge\&logo=github)"/>
+\</a>
 
-[![CHARTVEX](https://img.shields.io/badge/Brand-CHARTVEX-00A86B?style=for-the-badge)](https://github.com/sumitkumar5868)
+\<a href="[https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)">
+\<img src="[https://img.shields.io/badge/Project-CHARTVEX%20FUNDED%20LAB-00A86B?style=for-the-badge](https://img.shields.io/badge/Project-CHARTVEX%20FUNDED%20LAB-00A86B?style=for-the-badge)"/>
+\</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-## ⚡ CHARTVEX FUNDED LAB
+# ⚡ CHARTVEX FUNDED LAB
 
-**TRADE SMARTER. MANAGE RISK. STAY FUNDED.**
+### TRADE SMARTER. MANAGE RISK. STAY FUNDED.
+
+**Our Mission: Make professional prop firm management tools accessible to everyone.**
+
+\<br/>
+
+\<a href="[https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/](https://chartvex-funded-lab-483009829592.asia-southeast1.run.app/)"> \<img src="[https://img.shields.io/badge/EXPLORE_LIVE_PLATFORM-00C853?style=for-the-badge](https://img.shields.io/badge/EXPLORE_LIVE_PLATFORM-00C853?style=for-the-badge)"/> \</a>
+
+\<br/>\<br/>
 
 If you find this project useful, consider giving it a ⭐ on GitHub.
 
-[![Star this Repository](https://img.shields.io/github/stars/sumitkumar5868/CHARTVEX-FUNDED-LAB?style=social)](https://github.com/sumitkumar5868/CHARTVEX-FUNDED-LAB)
 
-**Made with ❤️ for the trading community.**
 
-</div>
+**Made with ❤️ for the global trading community.**
+
+\</div>
